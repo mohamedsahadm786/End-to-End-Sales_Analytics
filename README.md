@@ -270,22 +270,22 @@ Data Analytics | SQL | Power BI | Python
 ```text
 sales-analytics-project/
 │
-├── notebooks/
-│   └── sales_analysis.ipynb
+├── Python/
+│   └── EDA_Regional_Sales_Analysis.ipynb
 │
-├── sql/
+├── Sql/
 │   ├── sales_business_analysis.sql
-│   └── exploratory_sql_queries.sql
+│   └── ETL(Table_creation).sql
 │
-├── powerbi/
-│   └── regional_sales_dashboard.pbix
+├── Power BI/
+│   └── SALES REPORT.pbix
 │
-├── data/
-│   ├── raw_sales_data.xlsx
-│   └── cleaned_sales_data.xlsx
+├── Data/
+│   ├── Sales_data(EDA Exported).csv
+│   └── Regional Sales Dataset.xlsx
 │
-├── ppt/
-│   └── regional_sales_analysis.pptx
+├── PPT/
+│   └── Regional Sales Analysis.pptx
 │
 └── README.md
 ```
